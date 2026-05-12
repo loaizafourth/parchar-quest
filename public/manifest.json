@@ -1,0 +1,9 @@
+{
+  "name": "Parchar Quest Cali",
+  "short_name": "ParcharQuest",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f97316",
+  "theme_color": "#f97316",
+  "icons": []
+}

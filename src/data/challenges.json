@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ch1",
+    "title": "Paso básico en el Bulevar",
+    "description": "Demuestra el paso básico de salsa en la zona del Bulevar del Río.",
+    "type": "Salsa-Quest",
+    "xp": 50,
+    "zoneId": "bulevar",
+    "validators": ["QR", "Foto", "Audio"]
+  },
+  {
+    "id": "ch2",
+    "title": "Canto del Barranquero en Pance",
+    "description": "Graba el canto del ave barranquero en el Ecoparque Río Pance.",
+    "type": "Audio-Quest",
+    "xp": 40,
+    "zoneId": "pance",
+    "validators": ["Audio", "Foto"]
+  },
+  {
+    "id": "ch3",
+    "title": "Receta de champús en San Antonio",
+    "description": "Prepara y documenta un verdadero champús caleño en el barrio San Antonio.",
+    "type": "Gastro-Quest",
+    "xp": 30,
+    "zoneId": "sanantonio",
+    "validators": ["Foto", "QR"]
+  }
+]
